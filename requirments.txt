@@ -1,2 +1,2 @@
 streamlit
-google-genai
+google-genai==3.7.0
